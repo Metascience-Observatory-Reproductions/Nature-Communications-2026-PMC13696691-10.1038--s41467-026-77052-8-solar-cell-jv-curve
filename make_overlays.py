@@ -128,7 +128,7 @@ def main():
             ax.plot(V[rep], J[rep], ".", ms=1.5, color="red", label=f"{col}: sheet cells reproduced by replay.py ({rep.sum()})")
             ax.plot(V[~rep], J[~rep], ".", ms=4, color="blue")
         else:
-            ax.plot(V, J, ".", ms=1.5, color="blue", label=f"{col}: sheet values (not generated)")
+            ax.plot(V, J, ".", ms=1.5, color="blue", label=f"{col}: sheet values (no generator found)")
     ax.set_xlim(xv(253.765), xv(372.104)); ax.set_ylim(yv(144.938), yv(58.259))
     ax.set_xlabel("Voltage (V)"); ax.set_ylabel("Current density (mA/cm$^2$)")
     s0, s1 = summary

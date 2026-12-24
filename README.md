@@ -127,9 +127,9 @@ Run and check it as described under "How to reproduce".
 
 ## Published vs generated values
 
-Selected rows from `compare.csv` (all 1,300 rows are there). The "FAMA" column is shown for comparison and is not generated.
+Selected rows from `compare.csv` (all 1,300 rows are there). The "FAMA" column is shown for comparison; no generator was found for it.
 
-| sheet row | V | FAMA (not generated) | Passivated FAMA, published | generated, rounded to 5 decimals | draw |
+| sheet row | V | FAMA (no generator found) | Passivated FAMA, published | generated, rounded to 5 decimals | draw |
 |---|---|---|---|---|---|
 | C4 | 1.2 | -10.60714 | -0.62045 | -0.62045 | 0 |
 | C5 | 1.199 | -10.37857 | -0.35507 | -0.35506 | 1 |
